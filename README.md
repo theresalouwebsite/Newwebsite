@@ -49,7 +49,7 @@ Dann http://localhost:8000 öffnen.
 ## Einstellungen
 
 - **Google Analytics / Meta Pixel**: IDs oben in `assets/js/consent.js` eintragen. Ohne IDs erscheint kein Banner.
-- **Newsletter (Brevo)**: Formular-URL von Brevo in allen Seiten bei `<form class="nl" action="#"` statt `#` eintragen.
+- **Newsletter (Brevo)**: Das eigene Formular sendet an die Brevo-Formular-URL (`action="https://04b40d29.sibforms.com/serve/…"` in jeder Seite). Das Brevo-Skript und die Brevo-Styles werden bewusst nicht eingebunden. Bei einem neuen Brevo-Formular die URL in allen Seiten per Suchen & Ersetzen tauschen.
   In Brevo unter *Einstellungen → Bestätigung* (Double-Opt-in) diese Seiten eintragen:
   - Bestätigungsseite nach Absenden: `https://theresalou.com/newsletter-check-inbox.html`
   - Bestätigungsseite nach Klick auf den Link: `https://theresalou.com/newsletter-confirmed.html`
