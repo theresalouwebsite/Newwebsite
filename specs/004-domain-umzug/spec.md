@@ -64,7 +64,7 @@ Mail-Vorlagen, Brevo-Weiterleitungen und interne Verweise zeigen auf `https://th
 - **FR-008**: `noindex` darf nur auf Seiten bleiben, die nicht in Suchmaschinen sollen; eine `sitemap.xml` und `robots.txt` SOLLEN angelegt werden.
 - **FR-009**: Die Domain liegt heute bei one.com und MUSS zu INWX transferiert werden (Auth-Code von one.com). DNS läuft danach über INWX-Nameserver; alle Einträge aus FR-012 MÜSSEN vor Abschluss des Transfers bei INWX angelegt sein.
 - **FR-010**: Das Postfach studio@theresalou.com liegt heute bei one.com und MUSS zu iCloud+ (Eigene E-Mail-Domain, Theresas Apple-Account) umziehen. Vorher MÜSSEN alle vorhandenen Mails gesichert bzw. per Apple Mail von one.com nach iCloud kopiert werden.
-- **FR-011**: Alte Seite (A-Record heute 77.83.141.231) und one.com-Paket werden erst gekündigt, wenn Website, Mail und Brevo nach dem Umzug 48 h fehlerfrei laufen. [NEEDS CLARIFICATION: Läuft die alte Seite bei Vsble oder bei one.com?]
+- **FR-011**: Die alte Seite läuft im CMS Vsble (A-Record heute 77.83.141.231), Domain und Mail liegen bei one.com. Vsble und das one.com-Paket werden erst gekündigt, wenn Website, Mail und Brevo nach dem Umzug 48 h fehlerfrei laufen. Vorher Inhalte/Texte aus Vsble sichern, falls noch etwas gebraucht wird.
 - **FR-012**: Ziel-DNS bei INWX:
   - GitHub Pages: siehe FR-003.
   - Brevo (aus one.com übernommen): CNAME `brevo1._domainkey` → `b1.theresalou-com.dkim.brevo.com`; CNAME `brevo2._domainkey` → `b2.theresalou-com.dkim.brevo.com`; TXT `@` → `brevo-code:fb37144ca4d26e59147752464e169266`; TXT `_dmarc` → `v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com`.
