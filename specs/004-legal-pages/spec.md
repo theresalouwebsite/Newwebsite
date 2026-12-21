@@ -18,9 +18,9 @@
 ## Anforderungen
 
 - **FR-001** `imprint.html`: Name (Theresa Schraft, Künstlername Theresa Lou), ladungsfähige Anschrift, E-Mail, Telefon, Verantwortliche nach § 18 Abs. 2 MStV, Haftung für Inhalte und Links, Urheberrecht (aus Theresas Vorlage), Bildnachweise.
-- **FR-002** USt-IdNr. nur, falls vorhanden: als sichtbares TODO markiert, bis Theresa es klärt.
+- **FR-002** Keine USt-IdNr.: Theresa ist Freiberuflerin ohne USt-IdNr. (Dennis, 2026-12-21).
 - **FR-003** `privacy.html` deckt alle tatsächlich eingesetzten Dienste ab: GitHub Pages (Hosting, Server-Logs), lokale Schriften, Speicherung der Cookie-Wahl (localStorage), Kontakt per E-Mail, Brevo (Newsletter, Double-Opt-in), Google Analytics 4 und Meta Pixel (nur mit Einwilligung), Links zu Instagram/LinkedIn/Pinterest (keine Plugins), Betroffenenrechte, Aufsichtsbehörde Berlin.
-- **FR-004** Sprache Englisch wie die übrige Website. Keine TODO-Platzhalter außer FR-002.
+- **FR-004** Sprache Englisch wie die übrige Website. Keine TODO-Platzhalter.
 - **FR-005** Seiten bleiben `noindex`; Layout, Header, Footer unverändert. CI (html-validate, lychee) grün.
 
 ## Nicht im Umfang
@@ -30,7 +30,6 @@
 
 ## Offene Punkte für Theresa
 
-- USt-IdNr. vorhanden? Falls ja, eintragen; falls nein, Zeile löschen.
 - Telefonnummer im Impressum gewünscht? (Ein zweiter schneller Kontaktweg neben E-Mail wird empfohlen.)
 - E-Mail-Anbieter ist in der Erklärung bewusst nicht namentlich genannt (aktuell one.com, Wechsel zu iCloud/Apple geplant). Wer ihn nennen will: nach dem Wechsel in Abschnitt 6 ergänzen.
 - Bei Livegang auf theresalou.com: Stand-Datum der Datenschutzerklärung prüfen.
