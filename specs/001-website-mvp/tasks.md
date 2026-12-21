@@ -111,7 +111,7 @@
 
 ## Phase 10: Newsletter (FR-013, Teil von US3/US5)
 
-- [ ] T045 (Code fertig, Brevo-URL fehlt) Newsletter-Formular im Footer und auf About an Brevo-Formular-URL anbinden, `fetch` mit Erfolgs-/Fehlermeldung, Double-Opt-in-Hinweis (contracts/pages-and-forms.md) – **wartet auf Brevo-Formular-URL von Dennis**
+- [x] T045 Newsletter-Formular im Footer und auf About an Brevo-Formular-URL anbinden, `fetch` mit Erfolgs-/Fehlermeldung, Double-Opt-in-Hinweis (contracts/pages-and-forms.md) – **wartet auf Brevo-Formular-URL von Dennis**
 
 ---
 
