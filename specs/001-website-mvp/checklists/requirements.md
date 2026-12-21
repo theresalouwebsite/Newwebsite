@@ -13,7 +13,7 @@
 
 ## Requirement Completeness
 
-- [ ] No [NEEDS CLARIFICATION] markers remain (offen: FR-004 Hintergrund, FR-013 Newsletter)
+- [x] No [NEEDS CLARIFICATION] markers remain
 - [x] Requirements are testable and unambiguous
 - [x] Success criteria are measurable
 - [x] Success criteria are technology-agnostic
@@ -32,4 +32,4 @@
 ## Notes
 
 - Design-Details (Farben, Schrift, Layout) stammen aus Entwurf v4 und sind bewusst als Vorgabe genannt.
-- Vor `/speckit-plan` die zwei offenen Punkte klären.
+- Offene Punkte am 2026-12-21 geklärt (Hintergrund Rosa, Newsletter über Brevo).

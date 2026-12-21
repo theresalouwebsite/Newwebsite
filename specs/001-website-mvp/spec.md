@@ -144,7 +144,7 @@ Dennis (später Theresa) fügt ein neues Projekt hinzu.
 - **FR-001**: Die Website MUSS die Seiten Start (Work), About, Contact, je eine Seite pro Projekt sowie Imprint und Privacy umfassen, jede mit eigener Adresse.
 - **FR-002**: Gestaltung MUSS Entwurf v4 folgen: Schrift Manrope, Versalien mit leichter Sperrung für Navigation/Überschriften, Hintergrund #F4F1EC (Contact: Weiß), Logo als Bild, Stempel-Grafik.
 - **FR-003**: Die Kopfzeile MUSS fest oben stehen, auf dem Titelbild hell und sonst schwarz dargestellt werden. Layout-Variante „4 Ecken" aus Entwurf v4: Logo links, Navigation (Work, About, Contact) bzw. Burger rechts; das Logo steht nicht mittig (Entscheidung 2026-12-21).
-- **FR-004**: Hintergrundfarbe der Seite: [NEEDS CLARIFICATION: Entwurf v4 bietet „Rosa" (#F4F1EC) und „Creme" (#FDFAF6). Welche gilt?]
+- **FR-004**: Hintergrundfarbe der Seite MUSS „Rosa" #F4F1EC sein (Contact: Weiß); die Variante Creme entfällt (Entscheidung 2026-12-21).
 - **FR-005**: Die Startseite MUSS ein formatfüllendes Titelbild (eigene Bildvariante für Handy und Desktop) und das Projektraster wie in User Story 1 zeigen.
 - **FR-006**: Mehrbild-Projekte im Raster MÜSSEN durchblätterbar sein (Wischen, Pfeile, Zähler, Abschluss „View story →").
 - **FR-007**: Videos im Raster MÜSSEN stumm, automatisch und in Schleife laufen.
@@ -153,7 +153,7 @@ Dennis (später Theresa) fügt ein neues Projekt hinzu.
 - **FR-010**: Die Kontaktseite MUSS die Inhalte aus User Story 4 enthalten.
 - **FR-011**: Auf dem Handy MUSS ein Vollbild-Menü, auf dem Desktop eine sichtbare Navigation vorhanden sein.
 - **FR-012**: Der Footer MUSS auf allen Seiten erscheinen (Inhalte siehe User Story 5).
-- **FR-013**: Der Newsletter-Block (Text „Occasional notes on new work, projects and exhibitions.", E-Mail-Feld, runder „Sign up"-Button) MUSS angezeigt werden. Anmeldung: [NEEDS CLARIFICATION: Im MVP schon echte Anmeldung über Brevo (im Entwurf als „später Brevo" vermerkt), oder vorerst ausblenden?]
+- **FR-013**: Der Newsletter-Block (Text „Occasional notes on new work, projects and exhibitions.", E-Mail-Feld, runder „Sign up"-Button) MUSS angezeigt werden. Die Anmeldung MUSS im MVP echt über Brevo laufen, mit Double-Opt-in und Hinweis auf die Datenschutzerklärung; Erfolg und Fehler werden im Block angezeigt (Entscheidung 2026-12-21). Es dürfen keine geheimen Zugangsdaten (API-Keys) in die öffentliche Seite gelangen.
 - **FR-014**: Alle Bilder MÜSSEN Alt-Texte haben (aus Entwurf v4 übernehmen) und web-optimiert sein; Bilder außerhalb des sichtbaren Bereichs laden verzögert.
 - **FR-015**: Alle Bedienelemente MÜSSEN per Tastatur erreichbar sein; Links zu externen Diensten öffnen in neuem Tab.
 - **FR-016**: Das Entwurfs-Umschaltmenü aus v4 DARF NICHT in die Live-Seite übernommen werden.
