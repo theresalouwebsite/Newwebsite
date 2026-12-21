@@ -50,6 +50,10 @@ Dann http://localhost:8000 öffnen.
 
 - **Google Analytics / Meta Pixel**: IDs oben in `assets/js/consent.js` eintragen. Ohne IDs erscheint kein Banner.
 - **Newsletter (Brevo)**: Formular-URL von Brevo in allen Seiten bei `<form class="nl" action="#"` statt `#` eintragen.
+  In Brevo unter *Einstellungen → Bestätigung* (Double-Opt-in) diese Seiten eintragen:
+  - Bestätigungsseite nach Absenden: `https://theresalou.com/newsletter-check-inbox.html`
+  - Bestätigungsseite nach Klick auf den Link: `https://theresalou.com/newsletter-confirmed.html`
+  - Abmeldeseite (Einstellungen → Abmeldung, falls gewünscht): `https://theresalou.com/newsletter-unsubscribed.html`
 - **Domain**: Datei `CNAME` mit `theresalou.com` anlegen und DNS bei INWX setzen (A-Records auf GitHub Pages, `www` als CNAME auf `theresalouwebsite.github.io`).
 
 ## Veröffentlichen
