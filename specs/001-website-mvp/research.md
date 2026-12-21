@@ -14,7 +14,7 @@
 - **Alternatives**: Slider-Bibliothek – verstößt gegen Prinzip I.
 
 ## 4. Mobiles Menü
-- **Decision**: `<details>`/Checkbox-freie Lösung: Burger ist ein Link auf `#menu`, Overlay per `:target` – funktioniert ohne JS; JS schließt bei Bedarf und stellt den Scroll wieder her.
+- **Decision**: Lösung ohne Checkbox: Der Burger ist ein Link auf `#menu`, Overlay per `:target` – funktioniert ohne JS; JS schließt bei Bedarf und stellt den Scroll wieder her.
 - **Alternatives**: Checkbox-Hack wie v4 – unklare Semantik für Screenreader.
 
 ## 5. Bilder
