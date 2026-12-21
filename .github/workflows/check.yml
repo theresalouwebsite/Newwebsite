@@ -1,0 +1,25 @@
+name: Check site
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: HTML validieren
+        run: npx --yes html-validate@9 "*.html" "projects/*.html"
+      - name: Interne Links und Bilder prüfen
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --offline --no-progress --include-fragments --exclude-path 404.html "*.html" "projects/*.html"
+          fail: true
