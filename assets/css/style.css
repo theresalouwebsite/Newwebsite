@@ -1,0 +1,196 @@
+/* Theresa Lou – Stylesheet
+   Grundlage: Entwurf v4 (Kopfzeile „4 Ecken", Hintergrund Rosa).
+   Aufbau: 1 Basis · 2 Kopfzeile/Menü · 3 Startseite · 4 Projektseite · 5 About · 6 Contact
+           7 Textseiten · 8 Newsletter · 9 Footer · 10 Cookie-Banner · 11 Desktop (ab 900 px) */
+
+/* 1 Basis ------------------------------------------------------------ */
+@font-face{font-family:Manrope;font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/manrope-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/manrope-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/manrope-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/manrope-latin-700-normal.woff2) format("woff2")}
+
+:root{--bg:#F4F1EC;--ink:#000}
+.page-contact{--bg:#FFFFFF}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:400 14px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+body{overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+img{display:block;max-width:100%}
+.up{text-transform:uppercase;letter-spacing:.04em}
+.b5{font-weight:500}.b6{font-weight:600}.b7{font-weight:700}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:#000;color:#fff;padding:8px 12px}
+.skip:focus{left:8px}
+
+/* 2 Kopfzeile und Menü ------------------------------------------------ */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:20;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 10px 0 20px}
+.page-about .site-header{position:absolute}
+.logo{display:block}
+.logo img{width:160px;height:auto}
+.logo .lw{display:none}
+.onphoto .logo .lb{display:none}
+.onphoto .logo .lw{display:block}
+.dnav{display:none;gap:36px;align-items:center}
+.dnav a{display:block;padding:12px 0}
+.onphoto .dnav{color:#fff}
+.burger{width:44px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px}
+.burger span{display:block;width:24px;height:2px;background:#000}
+.onphoto .burger span{background:#fff}
+
+.menu{position:fixed;inset:0;z-index:30;background:var(--bg);display:none;align-items:center;justify-content:center}
+.menu:target{display:flex}
+.menu .main{display:flex;flex-direction:column;align-items:center;gap:18px;font-size:17px;line-height:1.4;letter-spacing:.16em}
+.menu .close{position:absolute;top:10px;right:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center}
+.menu .close span{position:absolute;width:24px;height:2px;background:#000}
+.menu .close span:first-child{transform:rotate(45deg)}
+.menu .close span:last-child{transform:rotate(-45deg)}
+.menu .mlogo{position:absolute;top:20px;left:20px}
+.menu .mlogo img{width:160px;height:auto}
+
+/* 3 Startseite -------------------------------------------------------- */
+.hero{display:block;position:relative}
+.hero picture{display:block}
+.hero img{width:100%;height:100vh;height:100svh;object-fit:cover;object-position:center 30%}
+.tag{position:fixed;left:20px;bottom:24px;margin:0;z-index:10;color:#000;transition:opacity .3s;line-height:1.45}
+.onphoto .tag{text-shadow:0 0 8px rgba(0,0,0,.35)}
+.onphoto .tag{color:#fff}
+.tag.l{pointer-events:none}
+.tag.r{left:auto;right:20px;text-align:right}
+.tag.off{opacity:0;pointer-events:none}
+
+.grid{display:grid;gap:0;scroll-margin-top:64px}
+.st{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track > a{display:block;flex:0 0 100%;scroll-snap-align:start}
+.track > a:hover{text-decoration:none}
+.track img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.track .end{display:flex;align-items:center;justify-content:center;aspect-ratio:4/5;background:var(--bg)}
+.client{position:absolute;left:16px;bottom:14px;z-index:2;color:#fff;text-shadow:0 0 8px rgba(0,0,0,.25);pointer-events:none;max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.count{position:absolute;right:16px;bottom:14px;z-index:2;color:#fff;font-weight:500;text-shadow:0 0 8px rgba(0,0,0,.25);pointer-events:none}
+.arr{display:none;position:absolute;top:50%;z-index:3;transform:translateY(-50%);width:44px;height:44px;border:0;background:none;color:#fff;text-shadow:0 0 8px rgba(0,0,0,.25);font:500 14px Manrope,sans-serif;cursor:pointer;opacity:0;transition:opacity .3s}
+.arr.l{left:8px}.arr.r{right:8px}
+.st:hover .arr,.arr:focus-visible{opacity:1}
+
+/* 4 Projektseite (Story) ---------------------------------------------- */
+.story .cred{padding:290px 30px 56px}
+.cr{margin:0}
+.story .hw{display:flex;flex-direction:column}
+.story .hw img{width:100%;height:auto}
+.story .hw .cp,.story .hw .nx{display:none}
+.story .sn{display:flex;justify-content:space-between;padding:120px 30px 0}
+.story .hbar{display:none}
+
+/* 5 About ------------------------------------------------------------- */
+.about{padding:112px 20px 0}
+.about h1,.about h2{margin:0 0 12px;font-size:14px}
+.about p{margin:0}
+.about .txt section{margin-top:28px}
+.about .pic img{width:100%;height:auto}
+.about .pic figcaption{margin-top:6px;font-size:11px;opacity:.7}
+.about .txt{margin-top:32px}
+.blk{margin-top:88px;border-top:1px solid #000;padding-top:32px;display:grid;gap:48px}
+.cl ul{list-style:none;margin:0;padding:0}
+.lats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.lp{display:flex;flex-direction:column;gap:2px}
+.lp:hover{text-decoration:none}
+.lp img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;margin-bottom:8px}
+
+/* 6 Contact ----------------------------------------------------------- */
+.ct{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px;padding:120px 20px 40px}
+.ctt{font-size:clamp(30px,6vw,64px);font-weight:600;letter-spacing:.55em;padding-left:.55em;margin:0 0 48px;text-transform:uppercase;line-height:1.1}
+.ct .nm{letter-spacing:.12em;margin:0 0 8px}
+.ct .ig{text-decoration:underline;text-underline-offset:3px}
+
+/* 7 Textseiten (Imprint, Privacy, 404) -------------------------------- */
+.text{max-width:720px;margin:0 auto;padding:140px 20px 0}
+.text h1{font-size:14px;margin:0 0 32px}
+.text h2{font-size:14px;margin:40px 0 8px}
+.text p,.text li{margin:0 0 12px}
+.text .todo{background:#fff6c2;padding:2px 4px}
+
+/* 8 Newsletter -------------------------------------------------------- */
+.stamp{display:block;aspect-ratio:780/1000;background:url(../img/brand/stamp-emblem.png) center/contain no-repeat}
+.nl{display:flex;align-items:center;gap:24px 32px;flex-wrap:wrap}
+.nl .nls{width:64px;flex:0 0 auto}
+.nl .nlt{flex:1 1 240px}
+.nl .nlt p{margin:0}
+.nl .nlf{display:flex;align-items:center;gap:16px}
+.nl input[type=email]{font:inherit;color:#000;background:transparent;border:0;border-bottom:1px solid #000;border-radius:0;padding:8px 0;width:220px}
+.nl input::placeholder{color:#000;opacity:.45}
+.nl .hp{position:absolute;left:-9999px}
+.dot{width:92px;height:92px;flex:0 0 auto;border:0;background:url(../img/brand/sticker-pink.png) center/contain no-repeat;color:#000;font:600 11px/1.2 Manrope,sans-serif;text-transform:uppercase;letter-spacing:.06em;cursor:pointer;transition:transform .25s}
+.dot:hover{transform:rotate(-8deg) scale(1.05)}
+.nl .msg{flex-basis:100%;margin:0}
+.nl .msg:empty{display:none}
+.nl.sent .nlf{display:none}
+.nl .legal{flex-basis:100%;margin:0;font-size:11px;opacity:.7}
+.about .nl{margin-top:88px;border-top:1px solid #000;padding-top:32px}
+
+/* 9 Footer ------------------------------------------------------------ */
+.site-footer{margin-top:120px;border-top:1px solid #000;padding:40px 20px 28px}
+.site-footer .nl{padding-bottom:40px;margin-bottom:40px;border-bottom:1px solid #000}
+.page-about .site-footer .nl{display:none}
+.site-footer .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 20px}
+.site-footer .cols div{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.site-footer .cols p{margin:0 0 10px}
+.site-footer .cols .fst{grid-column:1/-1;justify-self:end;width:72px}
+.linkbtn{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+.linkbtn:hover{text-decoration:underline;text-underline-offset:3px}
+.site-footer .copy{margin-top:56px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+
+/* 10 Cookie-Banner ---------------------------------------------------- */
+.consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;background:var(--bg);border:1px solid #000;padding:20px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center}
+.consent[hidden]{display:none}
+.consent p{margin:0;flex:1 1 280px}
+.consent .btns{display:flex;gap:12px}
+.consent button{font:600 12px/1 Manrope,sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:12px 18px;border:1px solid #000;background:transparent;color:#000;cursor:pointer;min-width:110px}
+.consent button:hover{background:#000;color:#fff}
+
+/* 11 Desktop ---------------------------------------------------------- */
+@media (max-width:359px){.tag.r{display:none}}
+@media (min-width:900px){
+ .tag{left:48px;bottom:32px}.tag.r{left:auto;right:48px}.mb{display:none}
+ .site-header{height:80px;padding:0 48px}
+ .logo img{width:200px}
+ .burger{display:none}
+ .dnav{display:flex}
+ .menu:target{display:none}
+
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding-top:4px;scroll-margin-top:80px}
+ .arr{display:block}
+
+ .about{max-width:1344px;margin:0 auto;padding:160px 48px 0}
+ .about .intro{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:64px;align-items:end}
+ .about .pic{max-width:460px;margin:0}
+ .about .txt{margin-top:0;max-width:620px}
+ .blk{grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:64px;margin-top:120px}
+ .about .nl{margin-top:120px}
+
+ .story .mob{display:none}
+ .story .hw{flex-direction:row;gap:4px;height:calc(100vh - 80px - 72px);margin-top:80px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding-right:48px}
+ .story .hw::-webkit-scrollbar{display:none}
+ .story .hw img{height:100%;width:auto;max-width:none;flex:0 0 auto}
+ .story .hw .cp{display:flex;flex:0 0 380px;flex-direction:column;justify-content:flex-end;padding:0 40px 0 48px}
+ .story .hw .nx{display:flex;flex:0 0 280px;align-items:center;justify-content:center}
+ .story .hbar{display:flex;align-items:center;justify-content:space-between;height:72px;padding:0 48px}
+ .story .hbar .prog{flex:0 0 200px;height:1px;background:rgba(0,0,0,.2);position:relative}
+ .story .hbar .prog i{position:absolute;left:0;top:0;height:1px;background:#000;width:0}
+ .page-story .site-footer{margin-top:0}
+
+ .text{padding-top:180px}
+
+ .site-footer{margin-top:160px;padding:56px 48px 32px}
+ .site-footer .nl,.site-footer .cols,.site-footer .copy{max-width:1344px;margin-left:auto;margin-right:auto}
+ .site-footer .nl{margin-bottom:56px;padding-bottom:56px}
+ .site-footer .cols{display:flex;gap:96px;align-items:flex-start}
+ .site-footer .cols .fst{margin-left:auto;align-self:flex-end;width:84px}
+ .site-footer .copy{margin-top:72px;display:grid;grid-template-columns:1fr auto 1fr;align-items:end}
+ .site-footer .copy span:first-child{justify-self:start}
+ .site-footer .copy span:last-child{justify-self:end}
+
+ .consent{left:auto;right:24px;bottom:24px;max-width:560px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
