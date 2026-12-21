@@ -4,7 +4,7 @@
 
 **Created**: 2026-12-21
 
-**Status**: Draft
+**Status**: Approved (Dennis, 2026-12-21)
 
 **Input**: Dennis: „Wir brauchen noch sämtliche Double-Opt-in-Seiten" und „diese Seite muss besser werden" (Screenshot der Standard-Bestätigungsmail von Brevo: grauer Brevo-Look, Button „JA, MELDEN SIE MICH ZU DIESER LISTE AN", Mischung aus Du und Sie).
 
@@ -40,22 +40,27 @@ Nach dem Absenden und nach dem Klick auf den Link landet die Besucherin auf Seit
 
 ### User Story 3 – Finale Willkommensmail (Priority: P3)
 
-Nach der Bestätigung erhält die Besucherin optional eine kurze Willkommensmail im gleichen Design.
+Nach der Bestätigung erhält die Besucherin eine kurze Willkommensmail im gleichen Design.
+
+**Acceptance Scenarios**:
+
+1. **Given** eine bestätigte Anmeldung, **When** Brevo die finale Mail sendet, **Then** kommt sie mit Betreff „Welcome to the newsletter", gleichem Design, kurzem Dank, Link zur Website und Abmeldelink.
 
 ### Edge Cases
 
 - Mehrfachanmeldung derselben Adresse: Brevo verschickt erneut die Bestätigung; keine Fehlermeldung auf der Seite.
 - Link älter als Brevos Gültigkeit: Brevo-Fehlerseite (nicht gestaltbar) – akzeptiert.
-- Domain noch nicht live: Logo und Links zeigen auf theresalou.com und funktionieren erst danach.
+- Domain noch nicht live: Testphase läuft über die Vorschau `https://theresalouwebsite.github.io/Newwebsite/` (siehe FR-007).
 
 ## Requirements *(mandatory)*
 
 - **FR-001**: Die Bestätigungsmail MUSS als eigenes HTML-Template in Brevo hinterlegt sein (Vorlage im Repo unter `brevo/`), mit Brevos Bestätigungslink-Platzhalter.
 - **FR-002**: Design MUSS der Website folgen (Farben, Logo, Typografie mit Mail-sicheren Ersatzschriften, schwarzer Button).
-- **FR-003**: Sprache der Mails: [NEEDS CLARIFICATION: Englisch wie die Website, oder Deutsch (das Brevo-Formular steht auf „de")?]
+- **FR-003**: Sprache der Mails: Englisch wie die Website (entschieden 2026-12-21). Das Brevo-Formular wird in Brevo ebenfalls auf Englisch gestellt.
 - **FR-004**: Footer der Mail MUSS Absender, Kontakt, Impressum und Datenschutz verlinken.
 - **FR-005**: Brevo-Einstellungen MÜSSEN auf die drei Seiten aus User Story 2 zeigen.
-- **FR-006**: Willkommensmail nach Bestätigung: [NEEDS CLARIFICATION: gewünscht (ja/nein)?]
+- **FR-006**: Nach der Bestätigung MUSS eine Willkommensmail (finale Bestätigungsmail in Brevo) verschickt werden, Vorlage `brevo/welcome.html`, mit Abmeldelink `{{ unsubscribe }}`.
+- **FR-007**: Testphase: Alle Links und Bilder der Mails und alle Brevo-Weiterleitungen zeigen auf die Vorschau `https://theresalouwebsite.github.io/Newwebsite/`, damit der ganze Ablauf über die Kontaktseite getestet werden kann. Mit Livegang der Domain werden sie per Suchen & Ersetzen auf `https://theresalou.com/` umgestellt.
 
 ## Success Criteria *(mandatory)*
 
