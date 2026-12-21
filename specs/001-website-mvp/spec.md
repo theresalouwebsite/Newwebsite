@@ -180,7 +180,7 @@ Theresa möchte sehen, wie Besucher die Seite nutzen (Google Analytics) und Werb
 
 ### Key Entities
 
-- **Projekt**: Name, Kategorie (Beauty, Fashion, Portrait, Campaign, Video), Credits, Bilder/Video in Reihenfolge mit Alt-Texten, Position im Raster. MVP-Projekte laut Entwurf: Dior Beauty, Amber Hours, Gingham Tide, Blue Hour, Motion, L:A Bruket, Silver Lining, Slow Mornings, Pinstripe, Still Water, Shoreline, Leather & Light.
+- **Projekt**: Name, Kategorie (Beauty, Fashion, Portrait, Campaign, Video), Credits, Bilder/Video in Reihenfolge mit Alt-Texten, Position im Raster. MVP-Projekte: die 18 echten Projekte aus `assets/img/projects/PROJECTS.md` (ersetzen die Platzhalter aus Entwurf v4; Reihenfolge wie auf theresalou.com, neue Projekte am Ende).
 - **Seite**: Start, About, Contact, Imprint, Privacy, Projektseiten.
 
 ## Success Criteria *(mandatory)*
@@ -196,7 +196,7 @@ Theresa möchte sehen, wie Besucher die Seite nutzen (Google Analytics) und Werb
 ## Assumptions
 
 - Seitensprache ist Englisch wie im Entwurf; Alt-Texte bleiben vorerst auf Deutsch wie im Entwurf.
-- Nur Dior Beauty hat im Entwurf eine ausgearbeitete Projektseite. Für das MVP bekommen alle anderen Projekte eine Projektseite nach derselben Vorlage, mit den vorhandenen Bildern und Platzhalter-Credits, bis Theresa Credits liefert.
+- Alle 18 Projekte bekommen eine Projektseite nach der Dior-Vorlage; Credits stammen aus den .rtf-Dateien (Gucci Beauty: noch keine Credits). Das Video-Projekt „Motion" aus dem Entwurf entfällt (kein Video vorhanden).
 - Telefonnummer laut CI: +49 157 585 22 176. Logos, Emblem, Stempel und Sticker kommen aus der offiziellen CI (`assets/img/brand/`).
 - Texte für Impressum und Datenschutz liefern Dennis/Theresa (oder ein Generator); die Seite stellt nur den Rahmen.
 - Originalbilder in voller Auflösung liegen vor und werden für das Web verkleinert.
