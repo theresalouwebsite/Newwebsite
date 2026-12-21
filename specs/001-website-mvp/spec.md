@@ -197,7 +197,7 @@ Theresa möchte sehen, wie Besucher die Seite nutzen (Google Analytics) und Werb
 
 - Seitensprache ist Englisch wie im Entwurf; Alt-Texte bleiben vorerst auf Deutsch wie im Entwurf.
 - Nur Dior Beauty hat im Entwurf eine ausgearbeitete Projektseite. Für das MVP bekommen alle anderen Projekte eine Projektseite nach derselben Vorlage, mit den vorhandenen Bildern und Platzhalter-Credits, bis Theresa Credits liefert.
-- Die Telefonnummer im Entwurf ist ein Platzhalter (+49 000 0000000); die echte Nummer liefert Theresa, sonst entfällt sie.
+- Telefonnummer laut CI: +49 157 585 22 176. Logos, Emblem, Stempel und Sticker kommen aus der offiziellen CI (`assets/img/brand/`).
 - Texte für Impressum und Datenschutz liefern Dennis/Theresa (oder ein Generator); die Seite stellt nur den Rahmen.
 - Originalbilder in voller Auflösung liegen vor und werden für das Web verkleinert.
 - Die Schrift Manrope wird selbst gehostet statt über Google Fonts geladen (Datenschutz, kein Drittanbieter laut Constitution).
