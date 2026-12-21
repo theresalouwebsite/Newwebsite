@@ -4,7 +4,7 @@
 
 **Created**: 2026-12-21
 
-**Status**: Draft
+**Status**: Draft (Entscheidungen Dennis 2026-12-21: Transfer zu INWX, Mail zu iCloud+)
 
 **Input**: Dennis: „nun müssen wir den Umzug vorbereiten". Die neue Website läuft als Vorschau unter `https://theresalouwebsite.github.io/Newwebsite/`, die alte Seite noch unter theresalou.com. Die Domain soll laut Projektentscheidung zu INWX, das Hosting ist GitHub Pages.
 
@@ -29,7 +29,8 @@ Wer `theresalou.com` oder `www.theresalou.com` aufruft, sieht die neue Website �
 **Acceptance Scenarios**:
 
 1. **Given** der Umzug, **When** eine Mail an studio@theresalou.com geht, **Then** kommt sie an (MX unverändert).
-2. **Given** eine Brevo-Mail, **When** sie verschickt wird, **Then** besteht sie SPF/DKIM/DMARC (Brevo-Einträge übernommen).
+2. **Given** der Umzug zu iCloud+, **When** Theresa in Apple Mail als studio@theresalou.com sendet, **Then** kommt die Mail an und besteht SPF/DKIM.
+3. **Given** eine Brevo-Mail, **When** sie verschickt wird, **Then** besteht sie SPF/DKIM/DMARC (Brevo-Einträge übernommen).
 
 ### User Story 3 – Alte Links landen sinnvoll (Priority: P2)
 
@@ -61,9 +62,14 @@ Mail-Vorlagen, Brevo-Weiterleitungen und interne Verweise zeigen auf `https://th
 - **FR-006**: Alle Vorschau-URLs (`theresalouwebsite.github.io/Newwebsite/`) in `brevo/*.html`, README und Brevo-Formular MÜSSEN auf `https://theresalou.com/` umgestellt werden.
 - **FR-007**: Impressum und Datenschutz MÜSSEN vor dem Umzug echte Texte enthalten (keine gelben Platzhalter), da die Seite dann öffentlich unter der Domain läuft.
 - **FR-008**: `noindex` darf nur auf Seiten bleiben, die nicht in Suchmaschinen sollen; eine `sitemap.xml` und `robots.txt` SOLLEN angelegt werden.
-- **FR-009**: Domain-Anbieter heute: [NEEDS CLARIFICATION: Wo liegt theresalou.com aktuell – one.com, Vsble oder woanders? Wird sie zu INWX transferiert oder bleibt sie und nur DNS wird geändert?]
-- **FR-010**: Mail-Anbieter: [NEEDS CLARIFICATION: Wo liegt das Postfach studio@theresalou.com – one.com, Microsoft 365 oder woanders?]
-- **FR-011**: Alte Seite: [NEEDS CLARIFICATION: Läuft sie bei Vsble? Wann darf sie gekündigt werden?]
+- **FR-009**: Die Domain liegt heute bei one.com und MUSS zu INWX transferiert werden (Auth-Code von one.com). DNS läuft danach über INWX-Nameserver; alle Einträge aus FR-012 MÜSSEN vor Abschluss des Transfers bei INWX angelegt sein.
+- **FR-010**: Das Postfach studio@theresalou.com liegt heute bei one.com und MUSS zu iCloud+ (Eigene E-Mail-Domain, Theresas Apple-Account) umziehen. Vorher MÜSSEN alle vorhandenen Mails gesichert bzw. per Apple Mail von one.com nach iCloud kopiert werden.
+- **FR-011**: Alte Seite (A-Record heute 77.83.141.231) und one.com-Paket werden erst gekündigt, wenn Website, Mail und Brevo nach dem Umzug 48 h fehlerfrei laufen. [NEEDS CLARIFICATION: Läuft die alte Seite bei Vsble oder bei one.com?]
+- **FR-012**: Ziel-DNS bei INWX:
+  - GitHub Pages: siehe FR-003.
+  - Brevo (aus one.com übernommen): CNAME `brevo1._domainkey` → `b1.theresalou-com.dkim.brevo.com`; CNAME `brevo2._domainkey` → `b2.theresalou-com.dkim.brevo.com`; TXT `@` → `brevo-code:fb37144ca4d26e59147752464e169266`; TXT `_dmarc` → `v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com`.
+  - iCloud+: MX `@` → `mx01.mail.icloud.com` und `mx02.mail.icloud.com` (Priorität 10); TXT `@` → `apple-domain=…` (Wert aus Apples Einrichtung); TXT `@` → `v=spf1 include:icloud.com ~all`; CNAME `sig1._domainkey` → Wert aus Apples Einrichtung. Maßgeblich sind die Werte, die iCloud bei der Einrichtung anzeigt.
+  - one.com-Einträge (MX, ed1/ed2/rsa1/rsa2-DKIM, one.com-SPF) entfallen.
 
 ## Success Criteria *(mandatory)*
 
