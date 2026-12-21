@@ -17,7 +17,7 @@ echte Einzelseiten zerlegt; eingebettete Bilder werden durch optimierte Bilddate
 **Language/Version**: HTML5, CSS3, Vanilla JavaScript (ES2017, ohne Module/Transpiler)
 
 **Primary Dependencies**: keine. Schrift Manrope selbst gehostet (WOFF2, SIL OFL).
-Extern nur Brevo (Newsletter-Formular-Endpunkt).
+Extern: Brevo (Newsletter-Formular-Endpunkt); Google Analytics 4 (gtag.js) und Meta Pixel (fbevents.js), beide nur nach Einwilligung.
 
 **Storage**: Dateien im Repo (HTML, Bilder). Keine Datenbank.
 
@@ -30,7 +30,7 @@ Lighthouse für Accessibility/Performance; Linkprüfung.
 
 **Performance Goals**: Titelbild < 2,5 s (LCP) mobil; Bilder je ca. 150–400 KB
 
-**Constraints**: kein Build-Schritt, keine npm-Pakete, ohne JavaScript benutzbar, DSGVO (keine Drittanbieter außer Brevo bei Anmeldung)
+**Constraints**: kein Build-Schritt, keine npm-Pakete, ohne JavaScript benutzbar, DSGVO/TDDDG (Tracking erst nach Einwilligung)
 
 **Scale/Scope**: ca. 18 Seiten (Start, About, Contact, Imprint, Privacy, 12 Projekte, 404), ca. 60 Bilder + 1 Video
 
@@ -43,7 +43,7 @@ Lighthouse für Accessibility/Performance; Linkprüfung.
 | III. Entwurf v4 als Vorlage | ✅ | CSS aus v4 übernommen, Variante „4 Ecken", Rosa |
 | IV. Bilder schnell | ✅ | WebP/JPEG in 2 Größen, lazy, width/height gesetzt |
 | V. Zugänglich, responsiv | ✅ | Echte Links statt Radio-Labels, Alt-Texte, ohne JS lesbar |
-| Kein Tracking / Drittanbieter | ✅ | Schrift lokal; Brevo nur beim Absenden des Formulars |
+| Tracking nur mit Einwilligung (v1.1.0) | ✅ | GA4 + Meta Pixel erst nach „Accept"; Schrift lokal; Brevo nur beim Absenden |
 | Impressum/Datenschutz | ✅ | Eigene Seiten |
 
 Nach Phase 1 erneut geprüft: keine Verstöße.
@@ -79,6 +79,7 @@ projects/
 assets/
   css/style.css            # alle Styles (aus Entwurf v4)
   js/main.js               # Komfortfunktionen, optional
+  js/consent.js            # Cookie-Banner, lädt GA4 + Meta Pixel nach Einwilligung
   fonts/manrope-*.woff2
   img/
     logo-black.svg, logo-white.svg, stamp.png, newsletter-dot.png

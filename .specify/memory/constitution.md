@@ -32,7 +32,10 @@ Die Seite funktioniert auf Handy, Tablet und Desktop und bleibt ohne JavaScript 
 
 - Hosting: GitHub Pages aus dem Repo `theresalouwebsite/newwebsite`, direkt aus dem Branch, ohne Build.
 - Domain: über INWX, per CNAME/DNS auf GitHub Pages; HTTPS erzwungen.
-- Keine Tracking- oder Drittanbieter-Skripte ohne ausdrückliche Entscheidung (DSGVO).
+- Tracking nur wie ausdrücklich entschieden: Google Analytics 4 und Meta Pixel (Entscheidung 2026-12-21).
+  Beide laden erst nach aktiver Einwilligung im Cookie-Banner (TDDDG/DSGVO); Ablehnen ist gleich
+  einfach wie Zustimmen, die Einwilligung ist jederzeit im Footer widerrufbar. Weitere Drittanbieter
+  nur nach neuer Entscheidung.
 - Impressum und Datenschutzerklärung sind Pflicht (deutsches Recht).
 - Prüfung vor jeder Veröffentlichung: Seite lokal im Browser öffnen, Links und Bilder prüfen,
   mobile Ansicht prüfen.
@@ -48,4 +51,4 @@ Diese Constitution hat Vorrang vor anderen Vorgaben im Repo. Änderungen nur nac
 Dennis, mit Versionserhöhung (MAJOR: Prinzip entfernt/neu definiert, MINOR: neues Prinzip/Abschnitt,
 PATCH: Formulierung). Jeder Plan prüft die Prinzipien; zusätzliche Komplexität muss begründet werden.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-21 | **Last Amended**: 2026-12-21
+**Version**: 1.1.0 | **Ratified**: 2026-12-21 | **Last Amended**: 2026-12-21

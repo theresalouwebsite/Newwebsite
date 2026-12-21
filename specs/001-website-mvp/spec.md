@@ -93,7 +93,7 @@ Die Besucherin bewegt sich auf jedem Gerät sicher durch die Seite.
 1. **Given** das Handy, **When** das Burger-Menü geöffnet wird, **Then** erscheint ein bildschirmfüllendes Menü mit Home, Work, About, Contact mittig; das Menü schließt per X und führt zurück zur vorherigen Seite.
 2. **Given** den Desktop (ab ca. 900 px), **When** eine Seite geladen ist, **Then** steht die Navigation (Work, About, Contact) sichtbar in der Kopfzeile, ohne Burger.
 3. **Given** „Work" im Menü, **When** gewählt, **Then** springt die Seite zum Projektraster der Startseite.
-4. **Given** jede Seite, **When** nach unten gescrollt wird, **Then** zeigt der Footer: Newsletter (außer auf About), Spalten Navigation, Contact (E-Mail, Atelierhaus, Bundesplatz 17, 10715 Berlin), Follow (Instagram, LinkedIn, Pinterest), Legal (Imprint, Privacy), den Stempel sowie „© 2026 Theresa Lou · Photography & Art Direction · Berlin".
+4. **Given** jede Seite, **When** nach unten gescrollt wird, **Then** zeigt der Footer: Newsletter (außer auf About), Spalten Navigation, Contact (E-Mail, Atelierhaus, Bundesplatz 17, 10715 Berlin), Follow (Instagram, LinkedIn, Pinterest), Legal (Imprint, Privacy, Cookie settings), den Stempel sowie „© 2026 Theresa Lou · Photography & Art Direction · Berlin".
 5. **Given** die Startseite, **When** der Footer ins Bild kommt, **Then** blenden die festen Texte unten links/rechts aus.
 
 ---
@@ -124,6 +124,23 @@ Dennis (später Theresa) fügt ein neues Projekt hinzu.
 
 1. **Given** die Anleitung im Repo, **When** Dennis eine bestehende Projektseite kopiert, Texte und Bilder tauscht und einen Eintrag im Raster der Startseite ergänzt, **Then** erscheint das Projekt nach dem Veröffentlichen online.
 2. **Given** neue Originalbilder, **When** sie nach der Anleitung vorbereitet werden, **Then** sind sie web-optimiert (Größe, Format) abgelegt.
+
+---
+
+### User Story 8 – Reichweite messen mit Einwilligung (Priority: P2)
+
+Theresa möchte sehen, wie Besucher die Seite nutzen (Google Analytics) und Werbung auf Instagram/Facebook auswerten (Meta Pixel), rechtskonform.
+
+**Why this priority**: Wichtig für Marketing, aber die Seite funktioniert auch ohne.
+
+**Independent Test**: Seite erstmals öffnen, Banner prüfen; ablehnen → keine Anfragen an Google/Meta; zustimmen → Seitenaufruf erscheint in GA4 und Meta Events Manager.
+
+**Acceptance Scenarios**:
+
+1. **Given** ein erster Besuch, **When** eine Seite lädt, **Then** erscheint ein schlichter Banner im Seiten-Design mit „Accept" und „Decline" gleichwertig nebeneinander und Link zur Datenschutzerklärung; vor einer Wahl werden weder Google Analytics noch Meta Pixel geladen.
+2. **Given** „Decline", **When** weitere Seiten besucht werden, **Then** erscheint kein Banner mehr und es werden keine Tracking-Daten gesendet.
+3. **Given** „Accept", **When** Seiten besucht werden, **Then** werden Seitenaufrufe an GA4 und Meta Pixel gesendet.
+4. **Given** der Footer-Link „Cookie settings", **When** er gewählt wird, **Then** erscheint der Banner erneut und die Wahl lässt sich ändern.
 
 ---
 
@@ -158,6 +175,7 @@ Dennis (später Theresa) fügt ein neues Projekt hinzu.
 - **FR-015**: Alle Bedienelemente MÜSSEN per Tastatur erreichbar sein; Links zu externen Diensten öffnen in neuem Tab.
 - **FR-016**: Das Entwurfs-Umschaltmenü aus v4 DARF NICHT in die Live-Seite übernommen werden.
 - **FR-017**: Die Seite MUSS Titel und Beschreibung für Suchmaschinen und Link-Vorschauen haben (Basis: „Theresa Lou – Photographer and Art Director based in Berlin. Fashion, beauty, editorial and portrait.").
+- **FR-019**: Google Analytics 4 und Meta Pixel MÜSSEN eingebunden sein und DÜRFEN erst nach Einwilligung laden; die Wahl wird gespeichert, ist über „Cookie settings" im Footer änderbar, und die Datenschutzerklärung nennt beide Dienste.
 - **FR-018**: Es MUSS eine kurze Anleitung „Neues Projekt hinzufügen" im Repo geben.
 
 ### Key Entities
@@ -183,4 +201,5 @@ Dennis (später Theresa) fügt ein neues Projekt hinzu.
 - Texte für Impressum und Datenschutz liefern Dennis/Theresa (oder ein Generator); die Seite stellt nur den Rahmen.
 - Originalbilder in voller Auflösung liegen vor und werden für das Web verkleinert.
 - Die Schrift Manrope wird selbst gehostet statt über Google Fonts geladen (Datenschutz, kein Drittanbieter laut Constitution).
+- GA4-Mess-ID und Meta-Pixel-ID liefert Dennis; Meta-Pixel und GA4 werden ohne erweiterte Abgleiche (keine E-Mail-Übergabe) genutzt.
 - Domain theresalou.com (abgeleitet aus der E-Mail-Adresse) wird bei INWX registriert und mit GitHub Pages verbunden; das ist nicht Teil dieser Spec.

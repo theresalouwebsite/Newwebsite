@@ -34,3 +34,9 @@
 
 ## 8. Hosting und Domain
 - **Decision**: GitHub Pages aus Branch `main`, Ordner `/`. Datei `CNAME` mit `theresalou.com`; bei INWX A-Records auf GitHub-Pages-IPs und `www` als CNAME auf `theresalouwebsite.github.io`; „Enforce HTTPS" aktivieren.
+
+## 9. Google Analytics 4 und Meta Pixel mit Einwilligung
+- **Decision**: Eigener kleiner Cookie-Banner (`consent.js`, ca. 60 Zeilen) im Seiten-Design. Wahl in `localStorage` (`tl-consent`: `granted`/`denied`). Erst bei `granted` werden `gtag.js` (GA4, `anonymize`-Standard, Consent Mode v2 mit `ad_storage`/`analytics_storage` = granted) und `fbevents.js` (PageView) nachgeladen. Footer-Link „Cookie settings" öffnet den Banner erneut; bei Widerruf werden GA-/Meta-Cookies gelöscht.
+- **Rationale**: Einwilligung vor dem Laden ist nach TDDDG §25/DSGVO Pflicht; eigener Banner ist kostenlos, ohne weiteren Drittanbieter und passt zu Prinzip I.
+- **Alternatives**: Consent-Manager wie Cookiebot/Usercentrics – kostenpflichtig ab gewissem Umfang, zusätzlicher Drittanbieter, schwerer im Design anzupassen.
+- **Hinweis**: Datenschutzerklärung muss GA4 und Meta (Datenübermittlung in die USA, EU-US Data Privacy Framework) nennen; Texte liefern Dennis/Theresa bzw. Generator.
