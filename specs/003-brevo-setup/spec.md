@@ -4,7 +4,7 @@
 
 **Created**: 2026-12-21
 
-**Status**: Draft
+**Status**: Done (Test 2026-12-21, 20:09: Bestätigungs- und Willkommensmail kommen im eigenen Design an; Dark-Mode-Umfärbung durch Outlook wird akzeptiert)
 
 **Input**: Dennis, Testanmeldung über die Vorschau (2026-12-21, 19:59): Die Bestätigungsmail kommt noch im Brevo-Standard. Betreff „Bestätige deine Anmeldung", blauer Button „JA, MELDEN SIE MICH ZU DIESER LISTE AN", deutscher Text mit Du und Sie gemischt.
 
