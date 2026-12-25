@@ -118,7 +118,7 @@ img{display:block;max-width:100%}
 .nl .nlt{flex:1 1 240px}
 .nl .nlt p{margin:0}
 .nl .nlf{display:flex;align-items:center;gap:16px}
-.nl input[type=email]{font:inherit;color:#000;background:transparent;border:0;border-bottom:1px solid #000;border-radius:0;padding:8px 0;width:220px}
+.nl input[type=email]{font:inherit;font-size:16px;color:#000;background:transparent;border:0;border-bottom:1px solid #000;border-radius:0;padding:8px 0;width:220px}
 .nl input::placeholder{color:#000;opacity:.45}
 .nl .hp{position:absolute;left:-9999px}
 .dot{width:92px;height:92px;flex:0 0 auto;border:0;background:url(../img/brand/sticker-pink.png) center/contain no-repeat;color:#000;font:600 11px/1.2 Manrope,sans-serif;text-transform:uppercase;letter-spacing:.06em;cursor:pointer;transition:transform .25s}
