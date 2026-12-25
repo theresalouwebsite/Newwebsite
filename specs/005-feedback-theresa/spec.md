@@ -69,7 +69,7 @@ Beide Seiten übernehmen die Texte aus Theresas Anhängen `IMPRINT_Text.rtf` und
 - **Titelbild Desktop**: erledigt (US12).
 - **Vorschaubild der Startseite**: erledigt (US12).
 - **Projektvorschau mit allen Bildern**: erledigt (US13).
-- **Brevo-Gesellschaft** im Datenschutz (Abschnitt 7): laut Rechnung bzw. Vertrag eintragen. Öffnungs- und Klick-Tracking in Brevo prüfen.
+- **Brevo-Gesellschaft** im Datenschutz (Abschnitt 6): Brevo GmbH, Berlin (kostenloses Konto, keine Rechnung; laut deutscher Datenschutzerklärung und Impressum von Brevo, 25.12.). Öffnungs- und Klick-Tracking in Brevo prüfen.
 - **GA4 und Meta Pixel**: nach dem Launch (Dennis, 25.12.). Bis dahin keine IDs, kein Banner. Brevo braucht keinen Banner (kein Skript, kein Cookie).
 - **Abmeldelink** in Brevo-Mails zeigt eine Brevo-Domain (optional, eigene Tracking-Domain nur in höheren Brevo-Tarifen).
 - **Newsletter-Bestätigung auf dem Handy kam nicht an**: Wahrscheinlich war die Adresse schon eingetragen; dann schickt Brevo keine neue Mail. Mit neuer Adresse testen.
