@@ -65,7 +65,7 @@ Die 404-Seite ist auch unter `…/Newwebsite/` korrekt gestaltet.
 Beide Seiten übernehmen die Texte aus Theresas Anhängen `IMPRINT_Text.rtf` und `Privacy Policy_Text.rtf`.
 
 ### Offene Punkte (noch nicht umgesetzt)
-- **Logo mittig und größer** (Desktop und mobil, „größer und dicker"). Das widerspricht der Entscheidung von Dennis vom 21.12. (Logo nicht mittig). [NEEDS CLARIFICATION: Dennis bestätigt; Theresa liefert die neue Logo-Datei.]
+- **Logo mittig und größer** (Desktop und mobil, „größer und dicker"). Entschieden (Dennis, 25.12.): ja, ersetzt die Entscheidung vom 21.12. Umsetzung, sobald Theresa die neue Logo-Datei liefert.
 - **Titelbild Desktop**: soll das „schwimmende Bild" werden, und weiße Schrift auf dem Bild funktioniert nicht. [NEEDS CLARIFICATION: genaue Bilddatei; Schriftfarbe hängt vom neuen Bild ab.]
 - **Vorschaubild der Startseite** beim Teilen: Theresa möchte ein anderes. [NEEDS CLARIFICATION: welches Bild]
 - **Projektvorschau zeigt höchstens 6 Bilder** (z. B. „1/6", obwohl ein Projekt mehr hat). Das ist bewusst so: die Reihe ist ein Teaser, alle Bilder stehen auf der Projektseite. [NEEDS CLARIFICATION: so lassen?]
