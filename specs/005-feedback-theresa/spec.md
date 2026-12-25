@@ -66,10 +66,21 @@ Beide Seiten übernehmen die Texte aus Theresas Anhängen `IMPRINT_Text.rtf` und
 
 ### Offene Punkte (noch nicht umgesetzt)
 - **Logo mittig und größer** (Desktop und mobil, „größer und dicker"). Entschieden (Dennis, 25.12.): ja, ersetzt die Entscheidung vom 21.12. Umsetzung, sobald Theresa die neue Logo-Datei liefert.
-- **Titelbild Desktop**: soll das „schwimmende Bild" werden, und weiße Schrift auf dem Bild funktioniert nicht. [NEEDS CLARIFICATION: genaue Bilddatei; Schriftfarbe hängt vom neuen Bild ab.]
-- **Vorschaubild der Startseite** beim Teilen: Theresa möchte ein anderes. [NEEDS CLARIFICATION: welches Bild]
-- **Projektvorschau zeigt höchstens 6 Bilder** (z. B. „1/6", obwohl ein Projekt mehr hat). Das ist bewusst so: die Reihe ist ein Teaser, alle Bilder stehen auf der Projektseite. [NEEDS CLARIFICATION: so lassen?]
+- **Titelbild Desktop**: erledigt (US12).
+- **Vorschaubild der Startseite**: erledigt (US12).
+- **Projektvorschau mit allen Bildern**: erledigt (US13).
 - **Brevo-Gesellschaft** im Datenschutz (Abschnitt 7): laut Rechnung bzw. Vertrag eintragen. Öffnungs- und Klick-Tracking in Brevo prüfen.
-- **GA4 und Meta Pixel**: Sollen sie überhaupt eingebaut werden? Ohne sie entfallen Cookie-Banner und Abschnitt 8. Falls ja, die Datenaufbewahrung in GA4 auf 14 Monate stellen.
+- **GA4 und Meta Pixel**: nach dem Launch (Dennis, 25.12.). Bis dahin keine IDs, kein Banner. Brevo braucht keinen Banner (kein Skript, kein Cookie).
 - **Abmeldelink** in Brevo-Mails zeigt eine Brevo-Domain (optional, eigene Tracking-Domain nur in höheren Brevo-Tarifen).
 - **Newsletter-Bestätigung auf dem Handy kam nicht an**: Wahrscheinlich war die Adresse schon eingetragen; dann schickt Brevo keine neue Mail. Mit neuer Adresse testen.
+
+## Entscheidungen Dennis, 25.12.2026
+
+### US12 – Neues Titelbild Desktop und Link-Vorschau (P1)
+Desktop-Titelbild ist `260622_KIM_0301.jpg` (Frau schwimmt in blauem Wasser, kariertes Kleid), als `hero-desktop.webp` (2300 px). Dasselbe Bild ist die Link-Vorschau der Startseite (`assets/img/home/og.jpg`). Weiße Schrift ist auf dem neuen Bild gut lesbar. Mobil bleibt das bisherige Bild.
+
+### US13 – Alle Bilder in den Projektreihen (P1)
+Die Reihen auf der Startseite zeigen alle Bilder eines Projekts (bisher höchstens 6).
+
+### US14 – Datenschutz ohne GA4/Meta bis zum Tracking-Start (P1)
+Solange GA4 und Meta Pixel nicht laufen, entfallen in der Datenschutzerklärung die Abschnitte „Storage of your cookie preferences" und „Analytics and marketing". Die übrigen Abschnitte sind neu nummeriert (1–9). Der Link „Cookie settings" ist aus dem Footer entfernt. `consent.js` und der Banner-Code bleiben im Projekt. Beim Tracking-Start kommen beide Abschnitte und der Link aus diesem Commit zurück (git history).
