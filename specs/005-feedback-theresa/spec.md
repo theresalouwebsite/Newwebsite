@@ -32,3 +32,44 @@
 
 - **SC-001**: `grep Bundesplatz` findet die Adresse nur noch in `imprint.html` und `privacy.html`.
 - **SC-002**: CI grün, Sichtprüfung About und Fußzeile mobil.
+
+## Testrunde 1 – Mail vom 23.12.2026
+
+Quelle: Theresas Mail „Re: YOUR NEW WEBSITE IS HERE" vom 23.12.2026.
+
+### US3 – Kontakt per WhatsApp (P1)
+Die Telefonnummer auf der Kontaktseite öffnet WhatsApp (`https://wa.me/4915758522176`) statt FaceTime oder eines Anrufs. Im Impressum bleibt `tel:`.
+
+### US4 – Pinterest-Link (P1)
+Alle Seiten verlinken auf `https://de.pinterest.com/studiotheresalou/`.
+
+### US5 – Menü ohne „Home" (P1)
+Das mobile Menü zeigt nur Work, About und Contact. Das Logo führt zur Startseite.
+
+### US6 – Schrift in den Ecken fett (P1)
+Menüpunkte (Desktop und mobil) und die Texte in den unteren Ecken stehen in Manrope Bold (700).
+
+### US7 – Projektvorschauen scharf (P1)
+Die Bilder in den Projektreihen der Startseite sind auf Retina- und großen Bildschirmen nicht mehr pixelig (`srcset` mit 800 px und 1600 px).
+
+### US8 – Newsletter-Feld zoomt nicht (P1)
+Auf dem iPhone zoomt die Seite beim Antippen des E-Mail-Felds nicht mehr hinein (Schriftgröße 16 px).
+
+### US9 – Link-Vorschau pro Projekt (P2)
+Wird der Link zu einem Projekt geteilt, zeigt die Vorschau dessen erstes Bild (`og.jpg` pro Projekt, absolute URL). Die Startseite behält vorerst das Titelbild.
+
+### US10 – Fehlerseite auf der Vorschau (P2)
+Die 404-Seite ist auch unter `…/Newwebsite/` korrekt gestaltet.
+
+### US11 – Impressum und Datenschutz in Theresas Fassung (P1)
+Beide Seiten übernehmen die Texte aus Theresas Anhängen `IMPRINT_Text.rtf` und `Privacy Policy_Text.rtf`.
+
+### Offene Punkte (noch nicht umgesetzt)
+- **Logo mittig und größer** (Desktop und mobil, „größer und dicker"). Das widerspricht der Entscheidung von Dennis vom 21.12. (Logo nicht mittig). [NEEDS CLARIFICATION: Dennis bestätigt; Theresa liefert die neue Logo-Datei.]
+- **Titelbild Desktop**: soll das „schwimmende Bild" werden, und weiße Schrift auf dem Bild funktioniert nicht. [NEEDS CLARIFICATION: genaue Bilddatei; Schriftfarbe hängt vom neuen Bild ab.]
+- **Vorschaubild der Startseite** beim Teilen: Theresa möchte ein anderes. [NEEDS CLARIFICATION: welches Bild]
+- **Projektvorschau zeigt höchstens 6 Bilder** (z. B. „1/6", obwohl ein Projekt mehr hat). Das ist bewusst so: die Reihe ist ein Teaser, alle Bilder stehen auf der Projektseite. [NEEDS CLARIFICATION: so lassen?]
+- **Brevo-Gesellschaft** im Datenschutz (Abschnitt 7): laut Rechnung bzw. Vertrag eintragen. Öffnungs- und Klick-Tracking in Brevo prüfen.
+- **GA4 und Meta Pixel**: Sollen sie überhaupt eingebaut werden? Ohne sie entfallen Cookie-Banner und Abschnitt 8. Falls ja, die Datenaufbewahrung in GA4 auf 14 Monate stellen.
+- **Abmeldelink** in Brevo-Mails zeigt eine Brevo-Domain (optional, eigene Tracking-Domain nur in höheren Brevo-Tarifen).
+- **Newsletter-Bestätigung auf dem Handy kam nicht an**: Wahrscheinlich war die Adresse schon eingetragen; dann schickt Brevo keine neue Mail. Mit neuer Adresse testen.
