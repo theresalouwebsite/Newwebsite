@@ -58,7 +58,7 @@ Mail-Vorlagen, Brevo-Weiterleitungen und interne Verweise zeigen auf `https://th
 - **FR-002**: Im Repo MUSS eine Datei `CNAME` mit `theresalou.com` liegen; in GitHub Pages MUSS die Custom Domain gesetzt und „Enforce HTTPS" aktiv sein.
 - **FR-003**: DNS MUSS so gesetzt werden: `@` A → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153; `@` AAAA → 2606:50c0:8000::153 … 8003::153; `www` CNAME → `theresalouwebsite.github.io`. Mail-Einträge bleiben unverändert.
 - **FR-004**: Die Domain SOLL in der GitHub-Organisation verifiziert werden (TXT-Eintrag `_github-pages-challenge-theresalouwebsite`), damit niemand sonst sie auf GitHub Pages nutzen kann.
-- **FR-005**: Für die wichtigsten alten URLs MÜSSEN Weiterleitungsseiten angelegt werden (kleine HTML-Datei mit `meta refresh` und `rel=canonical`, da GitHub Pages keine Server-Weiterleitungen kann). [NEEDS CLARIFICATION: Liste der alten URLs – lese ich von der alten Seite aus, sobald du ok sagst.]
+- **FR-005**: Für die wichtigsten alten URLs MÜSSEN Weiterleitungsseiten angelegt werden (kleine HTML-Datei mit `meta refresh` und `rel=canonical`, da GitHub Pages keine Server-Weiterleitungen kann). Liste aus der Sitemap der alten Seite (25.12.): `/about-wva/` → about, `/say-hi/` → contact, `/imprint/` → imprint, `/slideshow/` → Start; `/stories/<alt>/` → passendes Projekt (dior-beauty, webelongtothesea → we-belong-to-the-sea, neubau-eyewear-m3m → neubau-solar-orange, la-bruket, venus-x-blonde-magazine → venus, mimi-for-mirrrs-management → mimi-arok, dania-macias, solopreneur, lotte, lydia-amasko). Alte Stories ohne neues Projekt (18 Stück) → Start #work. Umgesetzt als `<pfad>/index.html`.
 - **FR-006**: Alle Vorschau-URLs (`theresalouwebsite.github.io/Newwebsite/`) in `brevo/*.html`, README und Brevo-Formular MÜSSEN auf `https://theresalou.com/` umgestellt werden.
 - **FR-007**: Impressum und Datenschutz MÜSSEN vor dem Umzug echte Texte enthalten (keine gelben Platzhalter), da die Seite dann öffentlich unter der Domain läuft.
 - **FR-008**: `noindex` darf nur auf Seiten bleiben, die nicht in Suchmaschinen sollen; eine `sitemap.xml` und `robots.txt` SOLLEN angelegt werden.
@@ -83,3 +83,18 @@ Mail-Vorlagen, Brevo-Weiterleitungen und interne Verweise zeigen auf `https://th
 - DNS-Änderungen und Domain-Transfer macht Dennis in den Anbieter-Oberflächen; Claude liefert exakte Einträge und prüft danach mit `dig`/Browser.
 - GitHub Pages ist für `main` / root eingeschaltet (Vorschau funktioniert).
 - Keine Zugangsdaten im Chat oder Repo.
+
+## Ablauf (Stand 25.12.2026)
+
+Die Website kann vor dem Mail-Umzug umziehen: Im one.com-DNS werden nur `@` A/AAAA und `www` geändert, MX und alle Mail-Einträge bleiben. Da die Coming-soon-Seite aktiv ist (Spec 006), zeigt theresalou.com danach diese statt der alten Vsble-Seite.
+
+1. **Website** (Dennis): Domain in der GitHub-Organisation verifizieren (FR-004), PR „Umzug" mergen, in Settings → Pages Custom Domain `theresalou.com` eintragen, im one.com-DNS FR-003 setzen; nach Zertifikat „Enforce HTTPS".
+2. **Brevo** (Dennis): Weiterleitungs-URLs im Formular auf theresalou.com umstellen, Vorlagen aus `brevo/*.html` neu einfügen.
+3. **Mail** (Theresa, Dennis): Mails sichern, iCloud+ „Eigene E-Mail-Domain" einrichten, Apples Einträge im DNS setzen (ersetzen one.com-MX/SPF/DKIM), Test.
+4. **Transfer** (Dennis): komplette Zone FR-012 bei INWX anlegen, dann Transfer mit Auth-Code von one.com.
+5. **Kündigen** (Theresa): Vsble und one.com nach 48 h fehlerfreiem Betrieb (FR-011).
+
+## Tasks
+- [x] T001 Alte URLs auslesen, Weiterleitungsseiten (FR-005)
+- [x] T002 `CNAME`, alle Vorschau-URLs auf theresalou.com (FR-006), `robots.txt`, `sitemap.xml` (FR-008)
+- [ ] T003 Schritte 1–5 oben, danach Prüfung SC-001 bis SC-004
