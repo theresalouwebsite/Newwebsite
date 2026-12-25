@@ -15,4 +15,5 @@
 - [x] T013 Prüfung Runde 2: html-validate, Screenshots 404, Menü, Startseite
 - [x] T015 [US12] Titelbild Desktop und og.jpg Startseite aus 260622_KIM_0301.jpg
 - [x] T016 [US13] Projektreihen mit allen Bildern
+- [x] T017 [US14] Datenschutz-Abschnitte 5 und 8 sowie Footer-Link „Cookie settings" bis zum Tracking-Start entfernt
 - [ ] T014 Offene Punkte klären (siehe spec.md) und als eigene Tasks ergänzen

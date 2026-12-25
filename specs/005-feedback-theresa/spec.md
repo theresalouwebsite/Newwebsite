@@ -81,3 +81,6 @@ Desktop-Titelbild ist `260622_KIM_0301.jpg` (Frau schwimmt in blauem Wasser, kar
 
 ### US13 – Alle Bilder in den Projektreihen (P1)
 Die Reihen auf der Startseite zeigen alle Bilder eines Projekts (bisher höchstens 6).
+
+### US14 – Datenschutz ohne GA4/Meta bis zum Tracking-Start (P1)
+Solange GA4 und Meta Pixel nicht laufen, entfallen in der Datenschutzerklärung die Abschnitte „Storage of your cookie preferences" und „Analytics and marketing". Die übrigen Abschnitte sind neu nummeriert (1–9). Der Link „Cookie settings" ist aus dem Footer entfernt. `consent.js` und der Banner-Code bleiben im Projekt. Beim Tracking-Start kommen beide Abschnitte und der Link aus diesem Commit zurück (git history).
