@@ -13,4 +13,6 @@
 - [x] T011 [US10] 404: Basis-Pfad für Vorschau und Domain
 - [x] T012 [US11] Impressum und Datenschutz aus Theresas Texten
 - [x] T013 Prüfung Runde 2: html-validate, Screenshots 404, Menü, Startseite
+- [x] T015 [US12] Titelbild Desktop und og.jpg Startseite aus 260622_KIM_0301.jpg
+- [x] T016 [US13] Projektreihen mit allen Bildern
 - [ ] T014 Offene Punkte klären (siehe spec.md) und als eigene Tasks ergänzen
