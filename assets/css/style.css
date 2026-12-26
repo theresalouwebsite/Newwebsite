@@ -194,3 +194,28 @@ img{display:block;max-width:100%}
  .consent{left:auto;right:24px;bottom:24px;max-width:560px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Coming-soon-Seite (Spec 006, aus soon.html verschoben für die CSP, Spec 007) */
+.page-soon{margin:0;background:#000;color:#fff}
+.soon{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:32px 20px 24px;box-sizing:border-box;overflow:hidden;isolation:isolate}
+.soon picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:-2}
+.soon::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(0,0,0,.45)}
+.soon>*{position:relative}
+.soon>picture{position:static}
+.soon .dot{background-image:url(../img/brand/sticker-beige.png)}
+@media (max-width:599px){.soon .top span{display:none}.soon .nl input[type=email]{width:100%}.soon .nlf{width:100%}}
+.soon .top{display:flex;justify-content:space-between;align-items:center}
+.soon .top img{width:160px;height:auto}
+.soon .mid{max-width:560px;margin:auto 0}
+.soon h1{font-weight:400;font-size:clamp(44px,8vw,96px);line-height:1;letter-spacing:-.02em;margin:0 0 20px}
+.soon .lead{font-size:16px;line-height:1.5;margin:0 0 36px;max-width:440px}
+.soon .nl{margin:0;padding:0;border:0;display:flex;max-width:none}
+.soon .nl input[type=email]{color:#fff;border-bottom-color:#fff;width:240px}
+.soon .nl input::placeholder{color:#fff;opacity:.7}
+.soon .nl .legal{opacity:.8}
+.soon .nl .legal a,.soon .bot a{color:#fff}
+.soon .bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;font-size:12px}
+.soon .bot div{display:flex;flex-wrap:wrap;gap:8px 20px}
+.soon .bot a{text-decoration:none}
+.soon .bot a:hover{text-decoration:underline}
+@media (min-width:900px){.soon{padding:40px 48px 32px}.soon .lead{font-size:18px}.soon::after{background:linear-gradient(90deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.55) 70%)}.soon .mid{margin:auto 0 64px auto;width:520px}}
