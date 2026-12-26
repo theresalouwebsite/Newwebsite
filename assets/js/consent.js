@@ -2,7 +2,9 @@
    Beide Dienste laden erst nach „Accept". Die Wahl wird im Browser gespeichert
    und lässt sich über „Cookie settings" im Footer jederzeit ändern.
 
-   IDs hier eintragen (öffentlich, kein Geheimnis). Leer = Dienst bleibt aus. */
+   IDs hier eintragen (öffentlich, kein Geheimnis). Leer = Dienst bleibt aus.
+   Wichtig (Spec 007): Vor dem Einschalten die Content-Security-Policy in allen
+   Seiten um die Google- und Meta-Adressen erweitern, sonst blockt der Browser sie. */
 var TL_GA4_ID = '';        // z. B. 'G-XXXXXXXXXX'
 var TL_META_PIXEL_ID = ''; // z. B. '123456789012345'
 
