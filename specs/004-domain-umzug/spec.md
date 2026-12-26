@@ -68,7 +68,7 @@ Mail-Vorlagen, Brevo-Weiterleitungen und interne Verweise zeigen auf `https://th
 - **FR-012**: Ziel-DNS bei INWX:
   - GitHub Pages: siehe FR-003.
   - Brevo (aus one.com übernommen): CNAME `brevo1._domainkey` → `b1.theresalou-com.dkim.brevo.com`; CNAME `brevo2._domainkey` → `b2.theresalou-com.dkim.brevo.com`; TXT `@` → `brevo-code:fb37144ca4d26e59147752464e169266`; TXT `_dmarc` → `v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com`.
-  - iCloud+: MX `@` → `mx01.mail.icloud.com` und `mx02.mail.icloud.com` (Priorität 10); TXT `@` → `apple-domain=…` (Wert aus Apples Einrichtung); TXT `@` → `v=spf1 include:icloud.com ~all`; CNAME `sig1._domainkey` → Wert aus Apples Einrichtung. Maßgeblich sind die Werte, die iCloud bei der Einrichtung anzeigt.
+  - iCloud+ (Werte aus Apples Einrichtung, 26.12.): MX `@` → `mx01.mail.icloud.com.` und `mx02.mail.icloud.com.` (Priorität 10); TXT `@` → `apple-domain=Xt0xb6ujvZWBoMzY`; TXT `@` → `"v=spf1 include:icloud.com ~all"`; CNAME `sig1._domainkey` → `sig1.dkim.theresalou.com.at.icloudmailadmin.com.`
   - one.com-Einträge (MX, ed1/ed2/rsa1/rsa2-DKIM, one.com-SPF) entfallen.
 
 ## Success Criteria *(mandatory)*
@@ -97,4 +97,6 @@ Die Website kann vor dem Mail-Umzug umziehen: Im one.com-DNS werden nur `@` A/AA
 ## Tasks
 - [x] T001 Alte URLs auslesen, Weiterleitungsseiten (FR-005)
 - [x] T002 `CNAME`, alle Vorschau-URLs auf theresalou.com (FR-006), `robots.txt`, `sitemap.xml` (FR-008)
-- [ ] T003 Schritte 1–5 oben, danach Prüfung SC-001 bis SC-004
+- [x] T003 Schritt 1 Website (26.12.: DNS bei one.com, Domain verifiziert, HTTPS aktiv) und Schritt 2 Brevo
+- [ ] T004 Schritt 3 Mail: Backup (one.com Backup & Restore oder Apple-Mail-Export) in Theresas OneDrive, dann iCloud-Einträge bei one.com, one.com-MX/SPF in den Standard-Einstellungen aus
+- [ ] T005 Schritte 4–5, danach Prüfung SC-001 bis SC-004
