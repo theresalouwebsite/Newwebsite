@@ -51,11 +51,11 @@ Dann http://localhost:8000 öffnen.
 - **Google Analytics / Meta Pixel**: IDs oben in `assets/js/consent.js` eintragen. Ohne IDs erscheint kein Banner.
 - **Newsletter (Brevo)**: Das eigene Formular sendet an die Brevo-Formular-URL (`action="https://04b40d29.sibforms.com/serve/…"` in jeder Seite). Das Brevo-Skript und die Brevo-Styles werden bewusst nicht eingebunden. Bei einem neuen Brevo-Formular die URL in allen Seiten per Suchen & Ersetzen tauschen.
   Mail-Vorlagen: `brevo/double-opt-in.html` (Bestätigungsmail) und `brevo/welcome.html` (Willkommensmail). Schritte in Brevo: [specs/002-newsletter-mails/plan.md](specs/002-newsletter-mails/plan.md).
-  Testphase: Vorlagen und Brevo-Weiterleitungen zeigen auf `https://theresalouwebsite.github.io/Newwebsite/`:
-  - nach Absenden: `https://theresalouwebsite.github.io/Newwebsite/newsletter-check-inbox.html`
-  - nach Klick auf den Bestätigungslink: `https://theresalouwebsite.github.io/Newwebsite/newsletter-confirmed.html`
-  - Abmeldeseite: `https://theresalouwebsite.github.io/Newwebsite/newsletter-unsubscribed.html`
-  Bei Livegang der Domain überall `https://theresalouwebsite.github.io/Newwebsite/` durch `https://theresalou.com/` ersetzen (Vorlagen und Brevo).
+  Testphase: Vorlagen und Brevo-Weiterleitungen zeigen auf `https://theresalou.com/`:
+  - nach Absenden: `https://theresalou.com/newsletter-check-inbox.html`
+  - nach Klick auf den Bestätigungslink: `https://theresalou.com/newsletter-confirmed.html`
+  - Abmeldeseite: `https://theresalou.com/newsletter-unsubscribed.html`
+  Bei Livegang der Domain überall `https://theresalou.com/` durch `https://theresalou.com/` ersetzen (Vorlagen und Brevo).
 - **Domain**: Datei `CNAME` mit `theresalou.com` anlegen und DNS bei INWX setzen (A-Records auf GitHub Pages, `www` als CNAME auf `theresalouwebsite.github.io`).
 
 ## Veröffentlichen
