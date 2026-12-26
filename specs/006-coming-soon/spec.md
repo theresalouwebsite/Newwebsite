@@ -21,4 +21,5 @@ Ein Weiterleitungs-Skript ist kein Schutz: Wer JavaScript abschaltet oder den Qu
 - [x] T002 `soon.html` mit eigenem Stil
 - [x] T003 `gate.js` und Einbindung in alle Seiten außer FR-003
 - [x] T004 html-validate, Screenshots Desktop/Mobil, Umleitung und `?preview` testen
+- [x] T006 Button auf der Coming-soon-Seite beige statt pink (Theresa, 26.12.)
 - [ ] T005 Beim Launch `ON = false`
